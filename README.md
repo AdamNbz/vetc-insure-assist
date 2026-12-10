@@ -1,6 +1,6 @@
-# LotusHacks
+# VETC InsureAssist
 
-LotusHacks is a hackathon project focused on AI-assisted vehicle insurance claim intake for the Vietnam market.  
+VETC InsureAssist is a hackathon project focused on AI-assisted vehicle insurance claim intake for the Vietnam market.  
 The product helps users report incidents, route claims intelligently, and prepare insurer-specific claim documents.
 
 ## Demo
